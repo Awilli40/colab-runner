@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "The current show-notes notebook. Same job as v1 \u2014 transcribe Tickers & Tactics MP3s with Whisper on a Colab GPU into timestamped transcripts and show notes, no Drive mount \u2014 but v2 (Dec 9, 2026) fixes v1's transcribe crash by skipping PyAV entirely and decoding the MP3 with ffmpeg instead. Start here.",
+  "kind": "notebook",
+  "notebook": "whisper_show_notes_v2.ipynb",
+  "origin": "drive",
+  "project": "01 \u2014 Whisper Show Notes",
+  "project_slug": "01-whisper-show-notes",
+  "published": true,
+  "slug": "whisper-show-notes-v2",
+  "title": "Whisper Show Notes v2 \u2014 podcast transcription (ffmpeg fix)"
+}

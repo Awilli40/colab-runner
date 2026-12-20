@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "Runs the proven Whisper show-notes pipeline across the WHOLE Tickers & Tactics catalog, newest to oldest, with the model loaded once \u2014 batch transcription for the back catalog, no Drive mount. Built Dec 9, 2026 from the single-episode notebook that transcribed CRM Ep 200 end-to-end. So far this one lives locally (not yet on Drive).",
+  "kind": "notebook",
+  "notebook": "whisper_backlog.ipynb",
+  "origin": "local",
+  "project": "01 \u2014 Whisper Show Notes",
+  "project_slug": "01-whisper-show-notes",
+  "published": true,
+  "slug": "whisper-backlog",
+  "title": "Whisper Backlog Run \u2014 the whole catalog"
+}

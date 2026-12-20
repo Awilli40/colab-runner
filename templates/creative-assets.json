@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "Image generation + upscaling for the shows: SDXL cover art and thumbnails for Tickers & Tactics, Giants meme stills, and Owl & Fox clip experiments, with a 2x upscale pass (Real-ESRGAN notes for hero images). Outputs save to Drive. House rules inside: the logo bumper stays the intro, AI material is silent B-roll only, no AI-rendered text in images.",
+  "kind": "notebook",
+  "notebook": "creative_assets.ipynb",
+  "origin": "drive",
+  "project": "03 \u2014 Creative Assets",
+  "project_slug": "03-creative-assets",
+  "published": true,
+  "slug": "creative-assets",
+  "title": "Creative Assets \u2014 cover art, thumbnails, memes"
+}

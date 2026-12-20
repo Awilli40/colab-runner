@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "Prototype Agentic OS pieces against an open model at zero API cost before anything is wired into the real hub: loads Qwen2.5-14B on a Colab A100 and trials agent-inbox triage and shared-memory summarising, offline. Experiments only \u2014 no broker calls, no credentials, nothing routes anywhere live.",
+  "kind": "notebook",
+  "notebook": "agentic_os_experiments.ipynb",
+  "origin": "drive",
+  "project": "04 \u2014 Agentic OS Experiments",
+  "project_slug": "04-agentic-os-experiments",
+  "published": true,
+  "slug": "agentic-os-experiments",
+  "title": "Agentic OS Experiments \u2014 open LLMs on a rented GPU"
+}

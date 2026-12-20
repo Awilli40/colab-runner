@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "Transcribe Tickers & Tactics episode MP3s with Whisper (faster-whisper, large-v3) on a Colab GPU and write timestamped show notes \u2014 transcript.md, transcript.srt and a chapter-draft show_notes.md per episode. No Google Drive mount: episodes pull straight from the show's public feed. A T4 is plenty. This is v1 \u2014 v2 (below) fixes a decode crash in this one.",
+  "kind": "notebook",
+  "notebook": "whisper_show_notes.ipynb",
+  "origin": "drive",
+  "project": "01 \u2014 Whisper Show Notes",
+  "project_slug": "01-whisper-show-notes",
+  "published": true,
+  "slug": "whisper-show-notes",
+  "title": "Whisper Show Notes \u2014 podcast transcription (v1)"
+}

@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "The whole dream-video pipeline in one notebook: Blender headless for exact, on-model scenes (the same character in every shot, timing that hits the script beat-for-beat), SDXL keyframes, an optional character LoRA, LTX image-to-video for organic motion, XTTS voices, and an ffmpeg assembly. All output to Drive. T4 covers most of it.",
+  "kind": "notebook",
+  "notebook": "blender_ai_video.ipynb",
+  "origin": "drive",
+  "project": "05 \u2014 Blender + AI Video",
+  "project_slug": "05-blender-ai-video",
+  "published": true,
+  "slug": "blender-ai-video",
+  "title": "Blender + AI Video Pipeline \u2014 the hybrid animation workshop"
+}

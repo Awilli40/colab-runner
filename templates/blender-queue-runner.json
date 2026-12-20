@@ -1,0 +1,12 @@
+{
+  "colab_url": "",
+  "description": "Runs Blender jobs from the Project 05 queue on Colab GPU, in chunks, with progress written to Drive after every chunk \u2014 a disconnect never loses more than one chunk and a re-run resumes where it stopped \u2014 then stitches the frames and writes a run report (GPU, session time, units). This is the owner's queue engine; the template runner notebook is the visitor-friendly variant of the same flow.",
+  "kind": "notebook",
+  "notebook": "blender_queue_runner.ipynb",
+  "origin": "drive",
+  "project": "05 \u2014 Blender + AI Video",
+  "project_slug": "05-blender-ai-video",
+  "published": true,
+  "slug": "blender-queue-runner",
+  "title": "Blender Queue Runner \u2014 Project 05 queue engine"
+}
