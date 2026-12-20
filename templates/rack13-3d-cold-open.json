@@ -1,0 +1,21 @@
+{
+  "slug": "rack13-3d-cold-open",
+  "title": "Rack 13 \u2014 3D cold-open look test",
+  "description": "The look test for Rack 13, Alvin's horror-comedy show: a real-3D, cinema-grade cold open \u2014 a modeled 3D PIP in a fully lit server corridor with atmosphere, screens flashing INSTALLING UPDATE 13 OF 13, clock hands spinning backward, a NOVA wall screen, and a scared PIP close-up with shallow depth of field, ending on the end card. Liminal / analog-horror VHS grade (grain, tracking wobble, 03:13 AM timestamp), opening on a wide zoomed-out establishing shot with a slow dolly push-in. 35 seconds, vertical 1080x1920, Cycles. NOTE: the Blender build script for this template has not been published yet \u2014 the runner will queue the job and stop at the render step until a script is added.",
+  "audio": "Reuse the synthesized sound bed from the flat build (hum, clicks, chime, sting) if available; captions burned in. Kokoro voices still pending a working install \u2014 do not block the render on TTS.",
+  "chunk_frames": 150,
+  "cinema_spec": "Photoreal liminal-space corridor: real modeled geometry with realistic materials and practical fluorescent lighting, volumetric haze, emptiness as the design (long empty stretches of corridor, no clutter). Cinematography: OPEN WIDE \u2014 zoomed-out establishing shot of the whole corridor with slow dolly push-in (the FNAF test's opening framing), long static holds, camera lingers a beat too long; close-ups rare and motivated. Grade: VHS pass in compositing (grain, slight tracking wobble, soft chroma bleed), timestamp overlay 03:13 AM, AgX filmic base. Cycles GPU denoised.",
+  "engine": "CYCLES (GPU, denoised, samples tuned per shot) for the cinema look; EEVEE_NEXT only for fast preview passes, never the final.",
+  "format": {
+    "fps": 30,
+    "frames": 1050,
+    "height": 1920,
+    "seconds": 35,
+    "width": 1080
+  },
+  "output": "rack13-3d-test.mp4 in the Drive output folder + progress updates in progress.json after every chunk",
+  "project": "Rack 13",
+  "source": "Build the scene from the Rack 13 story bible (~/workspace/user/files/Rack_13_story_bible.md) and reuse the shot timing/captions from ~/workspace/rack13/blender-short/ (build script + BUILD-NOTE.md).",
+  "what": "Real-3D CINEMA-GRADE version of the Rack 13 cold-open test Short (same beats): a modeled 3D PIP in a fully lit 3D server corridor with atmosphere, screens flash INSTALLING UPDATE 13 OF 13, clock hands spin backward, NOVA wall screen, scared PIP close-up with shallow depth of field, end card. This is the look test for the show's Blender route. Alvin's rule (Dec 17, 2026): always 3D, cinema grade when possible, no amateur work, never flat 2D.",
+  "style_decision": "DECIDED by Alvin Dec 17, 2026: the show look is LIMINAL / ANALOG-HORROR VHS \u2014 photoreal empty data center, VHS grain + tracking wobble, 03:13 AM timestamp overlay, fluorescent hum, long held silences. PLUS one borrowed element from the FNAF-style test: the wide ZOOMED-OUT establishing framing from its opening \u2014 open shots wide on the full corridor (slow push-in from the wide), so the space feels huge and empty around PIP. Reference cuts: liminal test ~/workspace/video-projects/372b64e4-b283-5224-b21d-0ea6cfc93fd9/rack13-liminal-vhs-style-test-final.mp4 (look) and FNAF test ~/workspace/video-projects/bfda2fd6-0e19-585b-85af-5b7c62af8db3/rack13-fnaf-style-test-final.mp4 (opening wide shot framing only)."
+}
